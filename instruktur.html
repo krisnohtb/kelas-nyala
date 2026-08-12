@@ -1,0 +1,196 @@
+<!--
+  Nama   : Krisno Hasmilu Hutabarat
+  NIM    : 240401010102
+  Kelas  : IF201
+  Matkul : Pemrograman Web 1 - UAS (Tema: Edukasi)
+  File   : instruktur.html - Halaman Profil Instruktur
+-->
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instruktur — Kelas Nyala</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="brand">Kelas<span>Nyala</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="kursus.html">Kursus</a></li>
+          <li><a href="instruktur.html">Instruktur</a></li>
+          <li><a href="daftar.html">Daftar</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+      </div>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 20px">
+      <div class="container" style="grid-template-columns: 1fr">
+        <div class="hero-copy">
+          <span class="eyebrow">Tim pengajar</span>
+          <h1>Belajar langsung dari praktisi, bukan sekadar teori buku.</h1>
+          <p class="hero-lead">
+            Setiap instruktur di Kelas Nyala punya pengalaman kerja nyata di
+            bidangnya, sehingga materi yang diajarkan relevan dengan kebutuhan
+            industri saat ini.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section style="padding-top: 20px">
+      <div class="container">
+        <div class="card-grid reveal">
+          <article class="index-card">
+            <div class="avatar-initials" style="background: #16233e">AP</div>
+            <span class="tag">Coding</span>
+            <h3>Anisa Putri</h3>
+            <p>
+              Front-end engineer dengan 6 tahun pengalaman di startup teknologi.
+              Mengampu kelas Fundamental Pemrograman Web dan JavaScript.
+            </p>
+          </article>
+          <article class="index-card">
+            <div class="avatar-initials" style="background: #2f6f62">BW</div>
+            <span class="tag">Desain</span>
+            <h3>Bagas Wirawan</h3>
+            <p>
+              Product designer yang pernah menangani riset pengguna untuk
+              aplikasi finansial. Mengampu kelas UI/UX dan Desain Grafis.
+            </p>
+          </article>
+          <article class="index-card">
+            <div class="avatar-initials" style="background: #c9821f">CL</div>
+            <span class="tag">Bisnis</span>
+            <h3>Citra Lestari</h3>
+            <p>
+              Konsultan UMKM yang telah mendampingi lebih dari 80 usaha kecil
+              menyusun strategi digital. Mengampu kelas Strategi Digital &
+              Keuangan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Jadwal mengajar</span>
+          <h2>Sesi live mingguan per instruktur</h2>
+          <p>
+            Semua sesi live direkam dan bisa ditonton ulang kapan saja lewat
+            dashboard siswa.
+          </p>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Instruktur</th>
+                <th>Kelas</th>
+                <th>Hari</th>
+                <th>Jam</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Anisa Putri</td>
+                <td>Fundamental Pemrograman Web</td>
+                <td>Selasa</td>
+                <td>19.00 - 21.00 WIB</td>
+              </tr>
+              <tr>
+                <td>Anisa Putri</td>
+                <td>JavaScript untuk Aplikasi Interaktif</td>
+                <td>Kamis</td>
+                <td>19.00 - 21.00 WIB</td>
+              </tr>
+              <tr>
+                <td>Bagas Wirawan</td>
+                <td>UI/UX untuk Pemula</td>
+                <td>Senin</td>
+                <td>20.00 - 22.00 WIB</td>
+              </tr>
+              <tr>
+                <td>Citra Lestari</td>
+                <td>Strategi Digital untuk UMKM</td>
+                <td>Sabtu</td>
+                <td>09.00 - 11.00 WIB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Suara instruktur</span>
+          <h2>Kenapa mereka memilih mengajar di Kelas Nyala</h2>
+          <p>
+            Dengarkan cuplikan singkat dari salah satu instruktur kami tentang
+            metode belajar yang diterapkan.
+          </p>
+        </div>
+        <div
+          class="media-block reveal"
+          style="background: var(--card); border: 1px solid var(--line)"
+        >
+          <audio controls>
+            <source
+              src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+              type="audio/mpeg"
+            />
+            Browser Anda tidak mendukung pemutaran audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Kelas Nyala</h4>
+            <p>
+              Platform belajar skill praktis untuk mahasiswa dan profesional
+              muda Indonesia.
+            </p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="kursus.html">Kursus</a></li>
+              <li><a href="instruktur.html">Instruktur</a></li>
+              <li><a href="daftar.html">Daftar</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <ul>
+              <li>halo@kelasnyala.id</li>
+              <li>(021) 555-0192</li>
+              <li>Jakarta Selatan, Indonesia</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> Kelas Nyala. Dibuat untuk keperluan UAS
+            Pemrograman Web 1.</span
+          >
+          <span>Krisno Hasmilu Hutabarat — NIM 240401010102</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

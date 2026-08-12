@@ -1,0 +1,215 @@
+<!--
+  Nama   : Krisno Hasmilu Hutabarat 
+  NIM    : 240401010102
+  Kelas  : IF201
+  Matkul : Pemrograman Web 1 - UAS (Tema: Edukasi)
+  File   : kursus.html - Halaman Daftar Kursus
+-->
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Kursus — Kelas Nyala</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="brand">Kelas<span>Nyala</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="kursus.html">Kursus</a></li>
+          <li><a href="instruktur.html">Instruktur</a></li>
+          <li><a href="daftar.html">Daftar</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+      </div>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 20px">
+      <div class="container" style="grid-template-columns: 1fr">
+        <div class="hero-copy">
+          <span class="eyebrow">Katalog kursus</span>
+          <h1>Pilih kelas sesuai jalur skill yang ingin kamu kuasai.</h1>
+          <p class="hero-lead">
+            Semua kelas dilengkapi modul tertulis, sesi live mingguan, dan
+            proyek akhir yang bisa langsung masuk portofolio.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section style="padding-top: 0">
+      <div class="container">
+        <input
+          type="text"
+          id="searchKursus"
+          class="search-input"
+          placeholder="Cari nama kursus..."
+        />
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="semua">Semua</button>
+          <button class="filter-btn" data-filter="coding">Coding</button>
+          <button class="filter-btn" data-filter="desain">Desain</button>
+          <button class="filter-btn" data-filter="bahasa">Bahasa</button>
+          <button class="filter-btn" data-filter="bisnis">Bisnis</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kode</th>
+                <th>Nama Kursus</th>
+                <th>Kategori</th>
+                <th>Level</th>
+                <th>Durasi</th>
+                <th>Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr
+                data-category="coding"
+                data-name="Fundamental Pemrograman Web"
+              >
+                <td>KLS-101</td>
+                <td>Fundamental Pemrograman Web</td>
+                <td><span class="badge">Coding</span></td>
+                <td>Pemula</td>
+                <td>8 minggu</td>
+                <td>Rp450.000</td>
+              </tr>
+              <tr
+                data-category="coding"
+                data-name="JavaScript untuk Aplikasi Interaktif"
+              >
+                <td>KLS-102</td>
+                <td>JavaScript untuk Aplikasi Interaktif</td>
+                <td><span class="badge">Coding</span></td>
+                <td>Menengah</td>
+                <td>10 minggu</td>
+                <td>Rp550.000</td>
+              </tr>
+              <tr data-category="coding" data-name="Dasar Basis Data & SQL">
+                <td>KLS-103</td>
+                <td>Dasar Basis Data &amp; SQL</td>
+                <td><span class="badge">Coding</span></td>
+                <td>Pemula</td>
+                <td>6 minggu</td>
+                <td>Rp399.000</td>
+              </tr>
+              <tr data-category="desain" data-name="UI/UX untuk Pemula">
+                <td>KLS-201</td>
+                <td>UI/UX untuk Pemula</td>
+                <td><span class="badge">Desain</span></td>
+                <td>Pemula</td>
+                <td>6 minggu</td>
+                <td>Rp399.000</td>
+              </tr>
+              <tr
+                data-category="desain"
+                data-name="Desain Grafis untuk Media Sosial"
+              >
+                <td>KLS-202</td>
+                <td>Desain Grafis untuk Media Sosial</td>
+                <td><span class="badge">Desain</span></td>
+                <td>Pemula</td>
+                <td>4 minggu</td>
+                <td>Rp299.000</td>
+              </tr>
+              <tr
+                data-category="bahasa"
+                data-name="Bahasa Inggris Percakapan Kerja"
+              >
+                <td>KLS-301</td>
+                <td>Bahasa Inggris Percakapan Kerja</td>
+                <td><span class="badge">Bahasa</span></td>
+                <td>Semua Level</td>
+                <td>8 minggu</td>
+                <td>Rp350.000</td>
+              </tr>
+              <tr data-category="bahasa" data-name="Bahasa Mandarin Dasar">
+                <td>KLS-302</td>
+                <td>Bahasa Mandarin Dasar</td>
+                <td><span class="badge">Bahasa</span></td>
+                <td>Pemula</td>
+                <td>10 minggu</td>
+                <td>Rp420.000</td>
+              </tr>
+              <tr
+                data-category="bisnis"
+                data-name="Strategi Digital untuk UMKM"
+              >
+                <td>KLS-401</td>
+                <td>Strategi Digital untuk UMKM</td>
+                <td><span class="badge">Bisnis</span></td>
+                <td>Semua Level</td>
+                <td>4 minggu</td>
+                <td>Rp299.000</td>
+              </tr>
+              <tr
+                data-category="bisnis"
+                data-name="Manajemen Keuangan Usaha Kecil"
+              >
+                <td>KLS-402</td>
+                <td>Manajemen Keuangan Usaha Kecil</td>
+                <td><span class="badge">Bisnis</span></td>
+                <td>Menengah</td>
+                <td>5 minggu</td>
+                <td>Rp349.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="center mt-lg">
+          Sudah menemukan kelas yang cocok?
+          <a href="daftar.html">Isi formulir pendaftaran di sini →</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Kelas Nyala</h4>
+            <p>
+              Platform belajar skill praktis untuk mahasiswa dan profesional
+              muda Indonesia.
+            </p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="kursus.html">Kursus</a></li>
+              <li><a href="instruktur.html">Instruktur</a></li>
+              <li><a href="daftar.html">Daftar</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <ul>
+              <li>halo@kelasnyala.id</li>
+              <li>(021) 555-0192</li>
+              <li>Jakarta Selatan, Indonesia</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> Kelas Nyala. Dibuat untuk keperluan UAS
+            Pemrograman Web 1.</span
+          >
+          <span>Krisno Hasmilu Hutabarat — NIM 240401010102</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

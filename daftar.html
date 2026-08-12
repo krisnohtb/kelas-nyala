@@ -1,0 +1,268 @@
+<!--
+  Nama   : Krisno Hasmilu Hutabarat
+  NIM    : 240401010102
+  Kelas  : IF201
+  Matkul : Pemrograman Web 1 - UAS (Tema: Edukasi)
+  File   : daftar.html - Halaman Formulir Pendaftaran
+-->
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Kursus — Kelas Nyala</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="brand">Kelas<span>Nyala</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="kursus.html">Kursus</a></li>
+          <li><a href="instruktur.html">Instruktur</a></li>
+          <li><a href="daftar.html">Daftar</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+      </div>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 20px">
+      <div class="container" style="grid-template-columns: 1fr">
+        <div class="hero-copy">
+          <span class="eyebrow">Formulir pendaftaran</span>
+          <h1>Satu langkah lagi menuju kelas pertamamu.</h1>
+          <p class="hero-lead">
+            Lengkapi data di bawah ini. Tim kami akan mengirimkan detail akses
+            kelas melalui email setelah pendaftaran dikonfirmasi.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section style="padding-top: 10px">
+      <div class="container">
+        <div class="form-card reveal">
+          <div id="formMsg" class="form-msg"></div>
+
+          <form id="formDaftar" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="nama"
+                  name="nama"
+                  placeholder="Contoh: Krisno Hasmilu"
+                />
+                <span class="field-error" id="namaError"
+                  >Nama minimal 3 karakter.</span
+                >
+              </div>
+              <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="nama@email.com"
+                />
+                <span class="field-error" id="emailError"
+                  >Format email tidak valid.</span
+                >
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telp">Nomor Telepon</label>
+                <input
+                  type="tel"
+                  id="telp"
+                  name="telp"
+                  placeholder="08xxxxxxxxxx"
+                />
+                <span class="field-error" id="telpError"
+                  >Masukkan nomor telepon yang valid.</span
+                >
+              </div>
+              <div class="form-group">
+                <label for="pilihKursus">Pilih Kursus</label>
+                <select id="pilihKursus" name="pilihKursus">
+                  <option value="">-- Pilih salah satu --</option>
+                  <option value="web">Fundamental Pemrograman Web</option>
+                  <option value="js">
+                    JavaScript untuk Aplikasi Interaktif
+                  </option>
+                  <option value="uiux">UI/UX untuk Pemula</option>
+                  <option value="desain">
+                    Desain Grafis untuk Media Sosial
+                  </option>
+                  <option value="inggris">
+                    Bahasa Inggris Percakapan Kerja
+                  </option>
+                  <option value="umkm">Strategi Digital untuk UMKM</option>
+                </select>
+                <span class="field-error" id="pilihKursusError"
+                  >Silakan pilih salah satu kursus.</span
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Latar Belakang Saat Ini</label>
+              <div class="radio-group">
+                <label
+                  ><input type="radio" name="latar" value="mahasiswa" checked />
+                  Mahasiswa</label
+                >
+                <label
+                  ><input type="radio" name="latar" value="karyawan" />
+                  Karyawan</label
+                >
+                <label
+                  ><input type="radio" name="latar" value="pencari-kerja" />
+                  Pencari Kerja</label
+                >
+                <label
+                  ><input type="radio" name="latar" value="lainnya" />
+                  Lainnya</label
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Metode Pembelajaran yang Diminati</label>
+              <div class="checkbox-group">
+                <label
+                  ><input type="checkbox" name="metode" value="live" checked />
+                  Sesi Live</label
+                >
+                <label
+                  ><input type="checkbox" name="metode" value="rekaman" /> Video
+                  Rekaman</label
+                >
+                <label
+                  ><input type="checkbox" name="metode" value="mentoring" />
+                  Mentoring 1-on-1</label
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="motivasi"
+                >Ceritakan Motivasimu
+                <span class="hint">(opsional)</span></label
+              >
+              <textarea
+                id="motivasi"
+                name="motivasi"
+                placeholder="Contoh: Saya ingin beralih karier ke bidang teknologi..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label
+                ><input type="checkbox" id="setuju" name="setuju" /> Saya
+                menyetujui syarat &amp; ketentuan Kelas Nyala.</label
+              >
+              <span class="field-error" id="setujuError"
+                >Anda harus menyetujui syarat &amp; ketentuan.</span
+              >
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Kirim Pendaftaran
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimoni siswa</span>
+          <h2>Bagaimana pengalaman belajar di Kelas Nyala?</h2>
+        </div>
+        <div class="card-grid reveal" style="grid-template-columns: 1fr 1fr">
+          <div class="testi-card">
+            <p class="testi-quote">
+              "Materinya runtut dan mentor sabar menjawab pertanyaan, walau saya
+              baru mulai belajar coding dari nol."
+            </p>
+            <div class="testi-name">Dwi Ramadhan</div>
+            <div class="testi-role">
+              Mahasiswa, peserta kelas Fundamental Pemrograman Web
+            </div>
+          </div>
+          <div class="testi-card">
+            <p class="testi-quote">
+              "Setelah ikut kelas UI/UX, saya berhasil menyusun portofolio dan
+              diterima magang di startup lokal."
+            </p>
+            <div class="testi-name">Salsa Amelia</div>
+            <div class="testi-role">
+              Fresh graduate, peserta kelas UI/UX untuk Pemula
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head reveal mt-lg">
+          <span class="eyebrow">Video</span>
+          <h2>Cerita lengkap dari salah satu alumni</h2>
+        </div>
+        <div class="media-block reveal">
+          <video controls>
+            <source
+              src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+              type="video/mp4"
+            />
+            Browser Anda tidak mendukung pemutaran video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Kelas Nyala</h4>
+            <p>
+              Platform belajar skill praktis untuk mahasiswa dan profesional
+              muda Indonesia.
+            </p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="kursus.html">Kursus</a></li>
+              <li><a href="instruktur.html">Instruktur</a></li>
+              <li><a href="daftar.html">Daftar</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <ul>
+              <li>halo@kelasnyala.id</li>
+              <li>(021) 555-0192</li>
+              <li>Jakarta Selatan, Indonesia</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> Kelas Nyala. Dibuat untuk keperluan UAS
+            Pemrograman Web 1.</span
+          >
+          <span>Krisno Hasmilu Hutabarat — NIM 240401010102</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

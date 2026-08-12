@@ -1,0 +1,229 @@
+<!--
+  Nama   : Krisno Hasmilu Hutabarat
+  NIM    : 240401010102
+  Kelas  : IF201
+  Matkul : Pemrograman Web 1 - UAS (Tema: Edukasi)
+  File   : kontak.html - Halaman Kontak & FAQ
+-->
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak & FAQ — Kelas Nyala</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="brand">Kelas<span>Nyala</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="kursus.html">Kursus</a></li>
+          <li><a href="instruktur.html">Instruktur</a></li>
+          <li><a href="daftar.html">Daftar</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+      </div>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 20px">
+      <div class="container" style="grid-template-columns: 1fr">
+        <div class="hero-copy">
+          <span class="eyebrow">Kontak & bantuan</span>
+          <h1>Ada pertanyaan sebelum mulai belajar?</h1>
+          <p class="hero-lead">
+            Cek jawaban dari pertanyaan yang paling sering ditanyakan, atau
+            hubungi tim kami langsung lewat formulir di bawah.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section style="padding-top: 10px">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Pertanyaan yang sering diajukan</h2>
+        </div>
+
+        <div class="reveal" style="max-width: 760px">
+          <div class="accordion-item">
+            <button class="accordion-trig">
+              Apakah saya perlu pengalaman sebelumnya untuk mengikuti kelas?
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Tidak. Sebagian besar kelas kami dirancang untuk pemula dan
+                sudah menyertakan modul dasar sebelum masuk ke materi lanjutan.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trig">
+              Apakah kelas berlangsung secara langsung (live) atau rekaman?
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Setiap kelas memiliki sesi live mingguan bersama mentor, dan
+                rekamannya bisa ditonton ulang kapan saja lewat dashboard siswa.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trig">
+              Bagaimana metode pembayaran yang tersedia?
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Kami menerima transfer bank, e-wallet, dan cicilan tanpa kartu
+                kredit melalui mitra pembayaran pihak ketiga.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trig">
+              Apakah ada sertifikat setelah menyelesaikan kelas?
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Ya, peserta yang menyelesaikan proyek akhir akan mendapatkan
+                sertifikat digital yang bisa dicantumkan di CV atau LinkedIn.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Jam operasional</span>
+          <h2>Tim dukungan kami siap membantu</h2>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Hari</th>
+                <th>Jam Layanan</th>
+                <th>Kanal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Senin - Jumat</td>
+                <td>08.00 - 20.00 WIB</td>
+                <td>Live chat & email</td>
+              </tr>
+              <tr>
+                <td>Sabtu</td>
+                <td>09.00 - 15.00 WIB</td>
+                <td>Live chat</td>
+              </tr>
+              <tr>
+                <td>Minggu & hari libur</td>
+                <td>Tutup</td>
+                <td>Email (dibalas hari kerja berikutnya)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Hubungi kami</span>
+          <h2>Kirim pesan langsung</h2>
+        </div>
+        <div class="form-card reveal">
+          <div id="kontakMsg" class="form-msg"></div>
+          <form id="formKontak" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="namaKontak">Nama</label>
+                <input
+                  type="text"
+                  id="namaKontak"
+                  name="namaKontak"
+                  placeholder="Nama Anda"
+                />
+                <span class="field-error" id="namaKontakError"
+                  >Nama tidak boleh kosong.</span
+                >
+              </div>
+              <div class="form-group">
+                <label for="emailKontak">Email</label>
+                <input
+                  type="email"
+                  id="emailKontak"
+                  name="emailKontak"
+                  placeholder="nama@email.com"
+                />
+                <span class="field-error" id="emailKontakError"
+                  >Format email tidak valid.</span
+                >
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                placeholder="Tulis pertanyaan atau masukan Anda di sini..."
+              ></textarea>
+              <span class="field-error" id="pesanError"
+                >Pesan minimal 10 karakter.</span
+              >
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Kelas Nyala</h4>
+            <p>
+              Platform belajar skill praktis untuk mahasiswa dan profesional
+              muda Indonesia.
+            </p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="kursus.html">Kursus</a></li>
+              <li><a href="instruktur.html">Instruktur</a></li>
+              <li><a href="daftar.html">Daftar</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <ul>
+              <li>halo@kelasnyala.id</li>
+              <li>(021) 555-0192</li>
+              <li>Jakarta Selatan, Indonesia</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> Kelas Nyala. Dibuat untuk keperluan UAS
+            Pemrograman Web 1.</span
+          >
+          <span>Krisno Hasmilu Hutabarat — NIM 240401010102</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
